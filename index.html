@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Волшебный Мир Игрушек - Радость для Ваших Детей!</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="logo">🎈 Волшебный Мир</div>
+                <ul class="nav-menu">
+                    <li><a href="#about">О нас</a></li>
+                    <li><a href="#toys">Игрушки</a></li>
+                    <li><a href="#benefits">Преимущества</a></li>
+                    <li><a href="#contact">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Подарите Детям Радость!</h1>
+                <p class="hero-subtitle">Качественные и безопасные игрушки для развития и веселья</p>
+                <button class="btn btn-primary" onclick="scrollToSection('toys')">Выбрать игрушку</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Почему выбирают нас?</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="icon">🛡️</div>
+                    <h3>Безопасность</h3>
+                    <p>Все игрушки сертифицированы и безопасны для детей</p>
+                </div>
+                <div class="about-card">
+                    <div class="icon">🎨</div>
+                    <h3>Развитие</h3>
+                    <p>Игрушки способствуют развитию творчества и воображения</p>
+                </div>
+                <div class="about-card">
+                    <div class="icon">⭐</div>
+                    <h3>Качество</h3>
+                    <p>Только проверенные производители и материалы</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Toys Section -->
+    <section id="toys" class="toys">
+        <div class="container">
+            <h2 class="section-title">Наши Игрушки</h2>
+            <div class="toys-grid">
+                <div class="toy-card">
+                    <div class="toy-image">🧸</div>
+                    <h3>Мягкие игрушки</h3>
+                    <p>Милые плюшевые друзья для самых маленьких</p>
+                    <span class="price">от 990₽</span>
+                    <button class="btn btn-secondary" onclick="openOrder('Мягкие игрушки')">Заказать</button>
+                </div>
+                <div class="toy-card">
+                    <div class="toy-image">🚂</div>
+                    <h3>Развивающие игры</h3>
+                    <p>Конструкторы, пазлы и логические игры</p>
+                    <span class="price">от 1490₽</span>
+                    <button class="btn btn-secondary" onclick="openOrder('Развивающие игры')">Заказать</button>
+                </div>
+                <div class="toy-card">
+                    <div class="toy-image">🎨</div>
+                    <h3>Наборы для творчества</h3>
+                    <p>Рисование, лепка и другие творческие наборы</p>
+                    <span class="price">от 790₽</span>
+                    <button class="btn btn-secondary" onclick="openOrder('Наборы для творчества')">Заказать</button>
+                </div>
+                <div class="toy-card">
+                    <div class="toy-image">🏀</div>
+                    <h3>Спортивные товары</h3>
+                    <p>Мячи, скакалки и активные игры</p>
+                    <span class="price">от 590₽</span>
+                    <button class="btn btn-secondary" onclick="openOrder('Спортивные товары')">Заказать</button>
+                </div>
+                <div class="toy-card">
+                    <div class="toy-image">🎭</div>
+                    <h3>Ролевые игры</h3>
+                    <p>Костюмы, кухни, наборы доктора и многое другое</p>
+                    <span class="price">от 1290₽</span>
+                    <button class="btn btn-secondary" onclick="openOrder('Ролевые игры')">Заказать</button>
+                </div>
+                <div class="toy-card">
+                    <div class="toy-image">🤖</div>
+                    <h3>Интерактивные игрушки</h3>
+                    <p>Роботы, говорящие игрушки и гаджеты</p>
+                    <span class="price">от 2490₽</span>
+                    <button class="btn btn-secondary" onclick="openOrder('Интерактивные игрушки')">Заказать</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="benefits">
+        <div class="container">
+            <h2 class="section-title">Наши Преимущества</h2>
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <span class="benefit-number">01</span>
+                    <h3>Быстрая доставка</h3>
+                    <p>Доставим игрушки в течение 1-3 дней</p>
+                </div>
+                <div class="benefit-item">
+                    <span class="benefit-number">02</span>
+                    <h3>Гарантия качества</h3>
+                    <p>30 дней на возврат или обмен товара</p>
+                </div>
+                <div class="benefit-item">
+                    <span class="benefit-number">03</span>
+                    <h3>Приятные цены</h3>
+                    <p>Регулярные скидки и акции для всех</p>
+                </div>
+                <div class="benefit-item">
+                    <span class="benefit-number">04</span>
+                    <h3>Поддержка 24/7</h3>
+                    <p>Всегда готовы помочь с выбором</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Оставьте заявку</h2>
+            <p class="contact-subtitle">Мы свяжемся с вами в ближайшее время</p>
+            <form class="contact-form" id="contactForm">
+                <input type="text" name="name" placeholder="Ваше имя" required>
+                <input type="tel" name="phone" placeholder="Телефон" required>
+                <input type="email" name="email" placeholder="Email" required>
+                <textarea name="message" placeholder="Сообщение" rows="4"></textarea>
+                <button type="submit" class="btn btn-primary">Отправить заявку</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Волшебный Мир Игрушек. Все права защищены.</p>
+            <div class="social-links">
+                <a href="#">Instagram</a>
+                <a href="#">VK</a>
+                <a href="#">Telegram</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Order Modal -->
+    <div id="orderModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Оформить заказ</h2>
+            <p id="orderProduct"></p>
+            <form class="order-form" id="orderForm">
+                <input type="text" name="name" placeholder="Ваше имя" required>
+                <input type="tel" name="phone" placeholder="Телефон" required>
+                <input type="email" name="email" placeholder="Email" required>
+                <button type="submit" class="btn btn-primary">Заказать</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
